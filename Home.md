@@ -1,1 +1,4 @@
-Welcome to the TomorinBot wiki!
+
+# 项目dev中，wiki文档版本可能落后，请以实际为准
+
+查看右侧边栏开始阅读
